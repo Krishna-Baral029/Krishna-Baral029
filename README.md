@@ -40,7 +40,7 @@
   <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
   </a>
-   <a href="https://nodejs.org" target="_blank" rel="noreferrer">
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
   </a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer">
@@ -53,7 +53,7 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="android-studio" width="40" height="40"/>
   </a>
   <a href="https://www.blender.org/" target="_blank" rel="noreferrer">
-    <img src="https://freepngimg.com/download/icon/social_media/915-blender.png" alt="blender" width="40" height="40"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" alt="blender" width="40" height="40"/>
   </a>
   <a href="https://unity.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="unity" width="40" height="40"/>
@@ -70,13 +70,9 @@
 
 ### 🌱 What I'm Currently Working On
 
-I’m currently focused on two exciting areas:
-1.  Animating a 3D model from scratch using **Blender**.
-2.  Developing my first major game title: **"COV" [Crime Over Virtue]**.
-
-📢 **The game's first trailer is scheduled to release on December 15, 2026!**
-<br>
-![COV Trailer Release](https://img.shields.io/badge/Release_Date-December_15,_2026-blueviolet?style=for-the-badge)
+I’m currently focused on two exciting projects:
+1. Continuously improving the UI and UX of my music app: **[Sonixtunes.app](https://sonixtunes.app/)**.
+2. Building my racing game: **"ADX" (Asphalt Drive Extreme)**.
 
 ---
 
@@ -85,16 +81,15 @@ I’m currently focused on two exciting areas:
 Here are a few projects I've built:
 
 #### 1. YouTube & TikTok Media Downloader
--   A tool to crack YouTube's security and download videos, audio, thumbnails, and profile pictures.
--   Also includes a TikTok downloader for videos, logos, and profiles.
--   **[Live Demo: Freetikzone.onrender.com](https://freetikzone.onrender.com/)**
--   ⚠️ *Warning: The website is hosted on a free service and may take a moment to load.*
+- A tool to crack YouTube's security and download videos, audio, thumbnails, and profile pictures.
+- Also includes a TikTok downloader for videos, logos, and profiles.
+- **[Live Demo: Freetikzone.onrender.com](https://freetikzone.onrender.com/)**
+- ⚠️ *Warning: The website is hosted on a free service and may take a moment to load.*
 
-#### 2. Sonnix Music Player
--   A web-based music player to stream any song you want, compatible with both mobile and desktop.
--   🤯 Fun Feature: You can download songs and entire playlists to listen offline!
--   **[Live Demo: Sonnix.netlify.app](https://sonnix.netlify.app/)**
--   ⚠️ *Warning: Responsiveness may vary. Adjust your browser's zoom level for the best experience.*
+#### 2. Sonixtunes
+- A web-based music player to stream any song you want, compatible with both mobile and desktop.
+- 🤯 Fun Feature: You can download songs and entire playlists to listen offline!
+- **[Live Demo: sonixtunes.app](https://sonixtunes.app/)**
 
 ...and many more in the works!
 
@@ -103,19 +98,19 @@ Here are a few projects I've built:
 ### 📫 How to Reach Me
 
 <p align="center">
-  <a href="mailto:dkrishna1029@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dkrishna1029@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://www.facebook.com/amrit.baral.902">
+  <a href="https://www.facebook.com/amrit.baral.902" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
-  <a href="https://www.linkedin.com/in/amrit-baral-1084a6383/">
+  <a href="https://www.linkedin.com/in/amrit-baral-1084a6383/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://wa.me/9779842083857">
+  <a href="https://wa.me/9779842083857" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
-  <a href="https://discord.com/users/1346850906531958862">
+  <a href="https://discord.com/users/1346850906531958862" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
 </p>
