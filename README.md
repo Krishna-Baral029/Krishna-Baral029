@@ -1,5 +1,5 @@
 <h1 align="center">
-  👋 Hi, I’m Amrit Krishna Baral
+  👋 Hi, I’m Krishna Baral
 </h1>
 
 <p align="center">
